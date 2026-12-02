@@ -1233,3 +1233,11 @@
 [2026-11-30T20:38:51+00:00] 52 entries after dedup
 [2026-11-30T20:39:31+00:00] Wrote index.html with 52 items
 [2026-11-30T20:39:33+00:00] EMAIL SENT  to hello@flytheplane.co.uk
+[2026-12-02T05:12:25+00:00] Loaded 19 sources
+[2026-12-02T05:13:01+00:00] FETCH FAILED  Aviation Source News: HTTPSConnectionPool(host='aviationsourcenews.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError("HTTPSConnection(host='aviationsourcenews.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+[2026-12-02T05:13:06+00:00] FETCH FAILED  Russian Aviation Insider: 401 Client Error: Unauthorized for url: https://rusaviainsider.com/feed/
+[2026-12-02T05:13:09+00:00] FETCH FAILED  African Aviation: HTTPSConnectionPool(host='www.africanaviation.org', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))
+[2026-12-02T05:13:10+00:00] 77 entries in the last 24h (of 275 fetched)
+[2026-12-02T05:13:10+00:00] 76 entries after dedup
+[2026-12-02T05:14:10+00:00] Wrote index.html with 76 items
+[2026-12-02T05:14:12+00:00] EMAIL SENT  to hello@flytheplane.co.uk
